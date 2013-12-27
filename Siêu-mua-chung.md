@@ -1,0 +1,3 @@
+<a href="http://www.sieumuachung.vn/">muachung</a> để mua những sản phẩm chất lượng, Điện thoại giá rẻ, <a href="http://www.sieumuachung.vn/danh-muc-viet-nam/dien-thoai-doc/3/">điện thoại độc</a>, các dòng điện thoại bán chạy như ZEEP A8I , HUMMER H2, NOKIA K60, <A href="http://sieumuachung.vn/viet-nam/dien-thoai-doc-la/nokia-k70-music-phone-pin-50000mah-dep-nhu-mo-ai-cung-mong-cho/400/">NOKIA K70</A>, NOKIA K80, ĐIỆN THOẠI BMW 760 và những <a href="http://www.sieumuachung.vn/danh-muc-viet-nam/hot-deal/2/">hot deal</a> cực chất khác.</p>
+<p>  <a href="http://phukienvn.net/p/dien-thoai/nokia-k60-dien-thoai-nokia-k60-dang-cap-va-khac-biet/">NOKIA K60</a></p>
+<p><a href="http://phukienvn.net/p/dien-thoai/nokia-k70-dien-thoai-caro-pin-khung/">NOKIA K70</a></p>
